@@ -1,0 +1,27 @@
+{
+  "hosting": {
+    "site": "software-studio-c09b0-abb1f",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "2026(Spring)_SS-Midterm Project.pptx",
+      "README.md",
+      "AI_reference.md",
+      "AI_reference.pdf",
+      "firestore.rules",
+      "*.log",
+      "Midterm_Project_*.zip"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}
